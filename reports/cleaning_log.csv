@@ -1,0 +1,10 @@
+step,rows
+raw rows,340249
+rows stamped in UTC,102224
+city spellings fixed,102359
+duplicate rows removed,3702
+test rows removed,900
+cancelled rows set aside,8661
+refund rows,10005
+refunds without a delivered order,0
+delivered orders,316981
