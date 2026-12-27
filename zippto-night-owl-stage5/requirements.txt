@@ -1,8 +1,0 @@
-pandas
-numpy
-scipy
-streamlit
-plotly
-matplotlib
-reportlab
-seaborn
